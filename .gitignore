@@ -1,0 +1,21 @@
+# Vivado project & generated build artifacts
+*.xpr
+*.os
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.cache/
+*.gen/
+.Xil/
+
+# OS & editor clutter
+Thumbs.db
+.DS_Store
+*.swp
+*~
